@@ -3,21 +3,24 @@ import React from "react";
 
 export default function Header() {
   return (
-    <header className="container flex justify-between px-4 mb-4 border-b border-b-red-50 h-16">
+    <header className="flex justify-between px-10 h-20">
       <div className="px-1">
-        <a href="/home">
+        <a href="/">
           <Image width={200} height={60} alt="Logo" src="/logo.png" />
         </a>
       </div>
-      <nav className="flex space-x-4">
-        <a href="/home" className="hover:text-gray-300">
-          Sign Up
+      <nav className="flex space-x-4 items-center mb-5">
+        <a href="/talent-marketplace" className="hover:text-gray-300">
+          Talent Marketplace
         </a>
-        <a href="/about" className="hover:text-gray-300">
-          About
+        <a href="/job-seekers" className="hover:text-gray-300">
+          Job Seekers
         </a>
-        <a href="/contact" className="hover:text-gray-300">
-          Contact
+        <a href="/about-us" className="hover:text-gray-300">
+          About us
+        </a>
+        <a href="/blog" className="hover:text-gray-300">
+          Blog
         </a>
       </nav>
     </header>

@@ -1,3 +1,4 @@
+import { UsersIcon } from "@heroicons/react/24/solid";
 import Image from "next/image";
 import React from "react";
 
@@ -21,6 +22,10 @@ export default function Header() {
         </a>
         <a href="/blog" className="hover:text-gray-300">
           Blog
+        </a>
+        <a href="/log-in" className="hover:text-gray-300 px-5">
+          <UsersIcon className="w-8 h-8 mr-2" />
+          Log-In
         </a>
       </nav>
     </header>

@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 
-function JobSeekerCard() {
+function TalentCard() {
   //const { picture, name, country, experience } = salesman;
 
   return (
@@ -74,4 +74,4 @@ function JobSeekerCard() {
   );
 }
 
-export default JobSeekerCard;
+export default TalentCard;

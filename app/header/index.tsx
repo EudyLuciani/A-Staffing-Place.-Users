@@ -4,28 +4,27 @@ import React from "react";
 
 export default function Header() {
   return (
-    <header className="flex justify-between px-10 h-20">
-      <div className="px-1">
+    <header className="flex justify-between px-10 h-40">
+      <div className="px-20 py-7">
         <a href="/">
-          <Image width={200} height={60} alt="Logo" src="/logo.png" />
+          <Image width={400} height={200} alt="Logo" src="/white-logo.png" />
         </a>
       </div>
-      <nav className="flex space-x-4 items-center mb-5">
-        <a href="/talent-marketplace" className="hover:text-gray-300">
+      <nav className="flex space-x-32 items-center mt-8 mr-32">
+        <a href="/talent-marketplace" className="text-4xl hover:text-pink-600">
           Talent Marketplace
         </a>
-        <a href="/job-seekers" className="hover:text-gray-300">
+        <a href="/job-seekers" className="text-4xl hover:text-pink-600">
           Job Seekers
         </a>
-        <a href="/about-us" className="hover:text-gray-300">
+        <a href="/about-us" className="text-4xl hover:text-pink-600">
           About us
         </a>
-        <a href="/blog" className="hover:text-gray-300">
+        <a href="/blog" className="text-4xl hover:text-pink-600">
           Blog
         </a>
-        <a href="/log-in" className="hover:text-gray-300 px-5">
-          <UsersIcon className="w-8 h-8 mr-2" />
-          Log-In
+        <a href="/login" className="hover:text-pink-600 px-5">
+          <UsersIcon className="w-14 h-14 mr-2" />
         </a>
       </nav>
     </header>

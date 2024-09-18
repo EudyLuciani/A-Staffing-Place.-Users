@@ -5,7 +5,7 @@ import React from "react";
 export default function Header() {
   return (
     <header className="flex justify-between px-10 h-40">
-      <div className="px-20 py-7">
+      <div className="px-20 py-5">
         <a href="/">
           <Image width={400} height={200} alt="Logo" src="/white-logo.png" />
         </a>

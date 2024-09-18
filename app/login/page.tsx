@@ -1,6 +1,7 @@
 //import React, { useState } from "react";
+import React from "react";
 
-function LoginView() {
+function Login() {
   //const [email, setEmail] = useState("");
   //const [password, setPassword] = useState("");
 
@@ -26,7 +27,6 @@ function LoginView() {
             <input
               type="email"
               id="email"
-              value=""
               //onChange={(e) => setEmail(e.target.value)}
               className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 focus:outline-blue-500 focus:ring-blue-500 ring-1"
               required
@@ -42,7 +42,6 @@ function LoginView() {
             <input
               type="password"
               id="password"
-              value=""
               //onChange={(e) => setPassword(e.target.value)}
               className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 focus:outline-blue-500 focus:ring-blue-500 ring-1"
               required
@@ -68,4 +67,4 @@ function LoginView() {
   );
 }
 
-export default LoginView;
+export default Login;

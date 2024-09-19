@@ -18,7 +18,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-        <div className="h-42 justify-between px-5 shadow shadow-gray-700 mb-16">
+        <div className="h-42 justify-between px-5 shadow shadow-gray-700">
           <Header />
         </div>
         <div>{children}</div>

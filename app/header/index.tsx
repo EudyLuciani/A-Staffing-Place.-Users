@@ -1,4 +1,4 @@
-import { UsersIcon } from "@heroicons/react/24/solid";
+import { UserCircleIcon } from "@heroicons/react/24/solid";
 import Image from "next/image";
 import React from "react";
 
@@ -10,7 +10,7 @@ export default function Header() {
           <Image width={400} height={200} alt="Logo" src="/white-logo.png" />
         </a>
       </div>
-      <nav className="flex space-x-32 items-center mt-8 mr-32">
+      <nav className="flex space-x-28 items-center mt-3 mr-10 ml-10">
         <a href="/talent-marketplace" className="text-4xl hover:text-pink-600">
           Talent Marketplace
         </a>
@@ -23,8 +23,11 @@ export default function Header() {
         <a href="/blog" className="text-4xl hover:text-pink-600">
           Blog
         </a>
-        <a href="/login" className="hover:text-pink-600 px-5">
-          <UsersIcon className="w-14 h-14 mr-2" />
+        <a href="/contact-us" className="text-4xl hover:text-pink-600">
+          Contact Us
+        </a>
+        <a href="/login" className="hover:text-pink-600 pr-5">
+          <UserCircleIcon className="w-16 h-16 mr-2 green-text" />
         </a>
       </nav>
     </header>

@@ -9,3 +9,27 @@
     text-wrap: balance;
   }
 }
+
+.home-talent-search {
+  background-size: fill;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: black;
+  color: white;
+}
+
+.background-blue {
+  background-color: #08035f;
+}
+
+.bordered {
+  border-radius: 50px;
+}
+
+.blue-text {
+  color: #08035f;
+}
+
+.green-text {
+  color: #5ec733;
+}

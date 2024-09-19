@@ -7,7 +7,7 @@ import OurWhy from "./home/our-why/page";
 function Home() {
   return (
     <div className="mx-auto w-full">
-      <div className="h-screen shadow shadow-pink-700">
+      <div className="h-screen home-talent-search">
         <TalentMarketplaceShortcut />
       </div>
       <div className="h-screen shadow shadow-pink-700">

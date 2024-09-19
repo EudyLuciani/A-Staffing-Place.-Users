@@ -23,7 +23,7 @@
 }
 
 .bordered {
-  border-radius: 50px;
+  border-radius: 60px;
 }
 
 .blue-text {
@@ -32,4 +32,8 @@
 
 .green-text {
   color: #5ec733;
+}
+
+.background-grey {
+  background-color: #fffffd;
 }

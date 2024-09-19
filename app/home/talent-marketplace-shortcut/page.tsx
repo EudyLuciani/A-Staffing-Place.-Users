@@ -14,13 +14,13 @@ export default function TalentMarketplaceShortcut() {
         </h3>
       </div>
       <div className="flex items-center justify-center">
-        <div className="flex bg-gray-300 h-44 w-4/5 items-center justify-center bordered">
+        <div className="flex bg-gray-300 h-52 w-4/5 items-center justify-center bordered">
           <MagnifyingGlassIcon className="relative left-32 h-16 w-16 blue-text rotate-90" />
           <input
-            className="w-3/5 h-24 rounded-full pl-36 text-3xl text-gray-800 mr-32"
+            className="w-3/5 h-32 rounded-full pl-40 text-4xl text-gray-800 mr-32"
             placeholder="skills, experience, software expertise and more"
           />
-          <button className="background-blue w-1/5 h-24 rounded-full text-3xl">
+          <button className="background-blue w-1/5 h-32 rounded-full text-4xl">
             Discover your next hire
           </button>
         </div>

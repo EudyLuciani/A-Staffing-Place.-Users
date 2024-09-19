@@ -10,7 +10,7 @@ function Home() {
       <div className="h-screen home-talent-search">
         <TalentMarketplaceShortcut />
       </div>
-      <div className="h-screen shadow shadow-pink-700">
+      <div className="h-screen background-gray">
         <HowTo />
       </div>
       <div className="h-screen shadow shadow-pink-700">

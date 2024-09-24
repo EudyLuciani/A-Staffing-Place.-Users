@@ -13,7 +13,7 @@ function Home() {
       <div className="h-screen background-gray">
         <HowTo />
       </div>
-      <div className="h-screen shadow shadow-pink-700">
+      <div className="h-screen bg-pink-200">
         <JoinOurTalent />
       </div>
       <div className="h-screen shadow shadow-pink-700">

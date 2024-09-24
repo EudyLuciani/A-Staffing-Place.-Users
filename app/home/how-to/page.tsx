@@ -8,9 +8,9 @@ export default function HowTo() {
   return (
     <>
       <div className="flex items-center justify-center h-1/5 flex-col mb-24">
-        <h3 className="text-5xl blue-text text-center font-extrabold tracking-tight">
+        <h1 className="text-5xl blue-text text-center font-extrabold tracking-tight">
           HOW TO USE A STAFFING PLACE TO HIRE YOUR NEXT SALES TOP PERFORMER?
-        </h3>
+        </h1>
       </div>
       <div className="flex items-center justify-center h-3/5">
         <div className="flex h-3/5 w-2/5 items-center justify-center flex-col mb-40 pt-10">

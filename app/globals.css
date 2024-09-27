@@ -38,6 +38,20 @@
   color: #5ec733;
 }
 
+.background-green {
+  background-color: #5ec733;
+}
+
 .background-grey {
   background-color: #fffffd;
+}
+
+.background-blue {
+  background-color: #08035f;
+}
+
+.background-blue:hover {
+  background-color: white;
+  border: 1px #08035f solid;
+  color: #08035f
 }

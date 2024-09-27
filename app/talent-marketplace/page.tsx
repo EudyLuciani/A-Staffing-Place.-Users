@@ -5,10 +5,10 @@ import Filters from "./filters/intex";
 export default function TalentMarketplace() {
   return (
     <div className="flex w-full">
-      <div className="w-2/5 h-screen shadow shadow-pink-700">
+      <div className="w-2/5 h-screen shadow shadow-pink-700 pt-14">
         <Filters></Filters>
       </div>
-      <div className="w-3/5 ml-32 mt-20">
+      <div className="w-3/5 ml-32 pt-14">
         <TalentCard />
       </div>
     </div>

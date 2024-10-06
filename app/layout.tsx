@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import Header from "./header";
-import Footer from "./footer";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -19,13 +17,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
-        <div className="h-42 justify-between px-5 shadow shadow-gray-700">
-          <Header />
-        </div>
         <div>{children}</div>
-        <div className="h-96 justify-between px-5 background-blue">
-          <Footer />
-        </div>
       </body>
     </html>
   );

@@ -1,6 +1,7 @@
 import React from "react";
 import TalentCard from "./talent-card";
 import Filters from "./filters/intex";
+const data = ["1 years", "3 years", "6 years"];
 
 export default function TalentMarketplace() {
   return (
@@ -9,7 +10,9 @@ export default function TalentMarketplace() {
         <Filters></Filters>
       </div>
       <div className="w-3/5 ml-32 pt-14">
-        <TalentCard />
+        {data.map((talent) => {
+          return <TalentCard talent={talent} />;
+        })}
       </div>
     </div>
   );

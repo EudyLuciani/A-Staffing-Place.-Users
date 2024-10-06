@@ -21,7 +21,7 @@ export default function BlogsNews() {
             src="https://images.pexels.com/photos/771742/pexels-photo-771742.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
           />
           <h1 className="text-4xl pl-56 pr-10 pt-10">
-            How your resume's presentation affect the hiring rate on big
+            How your resumes presentation affect the hiring rate on big
             companies..
             <p className="blue-text pt-10">read more...</p>
           </h1>
@@ -32,7 +32,7 @@ export default function BlogsNews() {
             src="https://images.pexels.com/photos/771742/pexels-photo-771742.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
           />
           <h1 className="text-4xl pl-56 pr-10 pt-10">
-            How your resume's presentation affect the hiring rate on big
+            How your resume{"'"}s presentation affect the hiring rate on big
             companies..
             <p className="blue-text pt-10">read more...</p>
           </h1>
@@ -43,7 +43,7 @@ export default function BlogsNews() {
             src="https://images.pexels.com/photos/771742/pexels-photo-771742.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
           />
           <h1 className="text-4xl pl-56 pr-10 pt-10">
-            How your resume's presentation affect the hiring rate on big
+            How your resume{"'"}s presentation affect the hiring rate on big
             companies..
             <p className="blue-text pt-10">read more...</p>
           </h1>

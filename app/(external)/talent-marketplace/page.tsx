@@ -11,7 +11,7 @@ export default function TalentMarketplace() {
       </div>
       <div className="w-3/5 ml-32 pt-14">
         {data.map((talent) => {
-          return <TalentCard talent={talent} />;
+          return <TalentCard key={talent} talent={talent} />;
         })}
       </div>
     </div>

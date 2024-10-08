@@ -4,8 +4,8 @@ import React from "react";
 
 export default function Header() {
   return (
-    <header className="flex justify-between px-10 h-40">
-      <div className="px-20 py-5">
+    <header className="flex justify-between px-10 h-32">
+      <div className="items-center flex px-20">
         <a href="/">
           <Image width={400} height={200} alt="Logo" src="/white-logo.png" />
         </a>
@@ -27,7 +27,7 @@ export default function Header() {
           Contact Us
         </a>
         <a href="/login" className="hover:text-pink-600 pr-5">
-          <UserCircleIcon className="w-16 h-16 mr-2 green-text" />
+          <UserCircleIcon className="w-12 h-12 mr-2 green-text" />
         </a>
       </nav>
     </header>

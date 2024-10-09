@@ -44,14 +44,14 @@ function TalentCard({ talent }: { talent: string }) {
               </div>
             </div>
             <div className="flex flex-col justify-center text-center text-xl">
-              <div className="mx-10 justify-center items-center text-center text-lg font-bold text-white space-x-2 mb-5">
-                <button className="background-blue py-2 px-10 bordered mb-3 mt-10">
+              <div className="justify-center items-center text-center text-lg font-medium text-white space-x-2 mb-5">
+                <button className="background-blue py-2 px-5 bordered mb-3 mt-10">
                   Ask a question
                 </button>
-                <button className="background-blue py-2 px-10 bordered mb-3 mt-10">
+                <button className="background-blue py-2 px-5 bordered mb-3 mt-10">
                   Resume
                 </button>
-                <button className="background-blue py-2 px-10 bordered mb-3 mt-10">
+                <button className="background-blue py-2 px-5 bordered mb-3 mt-10">
                   Schedule an interview
                 </button>
               </div>

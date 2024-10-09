@@ -13,7 +13,7 @@ export default function ExternalLayout({
         <Header />
       </div>
       {children}
-      <div className="h-96 justify-between px-5 footer">
+      <div className="h-80 justify-between px-5 footer">
         <Footer />
       </div>
     </>

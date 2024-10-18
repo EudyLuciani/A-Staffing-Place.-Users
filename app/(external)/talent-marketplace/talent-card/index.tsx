@@ -27,6 +27,9 @@ function TalentCard({ talent }: { talent: string }) {
             <label className="inline font-bold">Location:</label>
             <p className="inline ml-2">Venezuela</p>
             <br />
+            <label className="inline font-bold">Availability:</label>
+            <p className="inline ml-2">Immediately</p>
+            <br />
           </div>
           <div className="w-4/5 ml-20">
             <div className="flex justify-between mx-20">

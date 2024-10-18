@@ -48,12 +48,13 @@
 
 .background-blue {
   background-color: #08035f;
-}
-
-.background-blue:hover {
+ 
+  &:hover {
   background-color: white;
   border: 1px #08035f solid;
   color: #08035f
+ }
+
 }
 
 .footer {

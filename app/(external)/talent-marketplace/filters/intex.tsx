@@ -7,6 +7,7 @@ export default function Filters() {
         <h1>Search</h1>
         <input className="pl-2" placeholder="Search People..." />
         <h1>Filters</h1>
+
         <div></div>
       </div>
     </div>

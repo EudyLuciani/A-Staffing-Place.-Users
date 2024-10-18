@@ -92,7 +92,7 @@ export default function News() {
           <br />
           Another crucial thing when it comes to sales processes is the
           commission structure. As a top performer, you have to think in terms
-          of ‘’how much do I want to make and how quickly?’’. Only you will know
+          of "how much do I want to make and how quickly?". Only you will know
           if you are willing to pursue a long sales process conversion, a
           fast-paced process with several transactions, or a
           combination/case-by-case environment.

@@ -40,9 +40,9 @@ export default function News() {
         </h4>
         <h5>
           If you are engaged and feel passionate about your industry and want to
-          stay within, you'll benefit from your existing knowledge, experience,
-          and established relationships. This expertise can give you a
-          competitive edge and help you navigate industry-specific challenges.
+          stay within, you&apos;ll benefit from your existing knowledge,
+          experience, and established relationships. This expertise can give you
+          a competitive edge and help you navigate industry-specific challenges.
           Continuing in the same industry often means retaining your existing
           book of business and leads pipeline (Depending on non-compete
           agreements). This can provide a steady stream of opportunities and
@@ -54,7 +54,7 @@ export default function News() {
           understanding how your specific sales skills align with the demands of
           a new sector is crucial. Consider the unique selling points of the new
           field and how your expertise can contribute to success. Research the
-          industry's current trends and forecast for the upcoming years to
+          industry&apos;s current trends and forecast for the upcoming years to
           identify growth opportunities and potential challenges. This will help
           you make an informed decision and tailor your approach accordingly.
         </h5>
@@ -67,22 +67,22 @@ export default function News() {
           strengths, weaknesses, and the contributions of others.
           <br />
           <br />
-          Let's use a couple of examples:
+          Let&apos;s use a couple of examples:
           <br />
           <br />
           <p className="px-20">
-            <strong className="font-extrabold">- </strong> If you've primarily
-            focused on closing deals and have been provided with warm leads, you
-            might question your ability to find new leads in a role that
-            requires prospecting. This transition would necessitate developing
-            new skills and stepping outside of your comfort zone.
+            <strong className="font-extrabold">- </strong> If you&apos;ve
+            primarily focused on closing deals and have been provided with warm
+            leads, you might question your ability to find new leads in a role
+            that requires prospecting. This transition would necessitate
+            developing new skills and stepping outside of your comfort zone.
             <br />
-            <strong className="font-extrabold">- </strong> If you've excelled at
-            finding and converting leads for the account management team or
-            outside salespeople, you might be tempted to apply for an Account
-            Manager position. However, this new role often requires different
-            skills than lead generation, and without the necessary expertise,
-            you could struggle.
+            <strong className="font-extrabold">- </strong> If you&apos;ve
+            excelled at finding and converting leads for the account management
+            team or outside salespeople, you might be tempted to apply for an
+            Account Manager position. However, this new role often requires
+            different skills than lead generation, and without the necessary
+            expertise, you could struggle.
           </p>
           <br />
           To overcome these gaps or any other skill-related challenge, the first
@@ -99,29 +99,30 @@ export default function News() {
         </h5>
         <h4 className="font-medium py-10">3.- Is my LinkedIn/CV updated?</h4>
         <h5>
-          I'm not talking about an expensive CV builder edition to show. Focus
-          on showcasing your milestones, success cases, or awards. Quantify your
-          achievements to demonstrate your impact. For example, instead of
-          simply stating 'increased sales,' say 'increased sales by 25% through
-          effective cold calling, email, LinkedIn strategy…'.
+          I&apos;m not talking about an expensive CV builder edition to show.
+          Focus on showcasing your milestones, success cases, or awards.
+          Quantify your achievements to demonstrate your impact. For example,
+          instead of simply stating &apos;increased sales,&apos; say
+          &apos;increased sales by 25% through effective cold calling, email,
+          LinkedIn strategy…&apos;.
           <br />
           <br />
           Tailor your profile to highlight the skills and experiences most
           relevant to your target roles. Develop a strong personal brand that
           aligns with your career goals. By taking the time to update and
-          optimize your LinkedIn and CV, you'll increase your chances of showing
-          tangible results, also it works as an introspection exercise to
-          identify important achievements in your career and be prepared for the
-          interviews ahead.
+          optimize your LinkedIn and CV, you&apos;ll increase your chances of
+          showing tangible results, also it works as an introspection exercise
+          to identify important achievements in your career and be prepared for
+          the interviews ahead.
           <br />
           <br />
-          Before embarking on your next remote sales adventure, it's crucial to
-          assess your readiness and align your career goals. By asking yourself
-          the 3 key questions outlined in this article, you can make informed
-          decisions and increase your chances of success. Remember that the A
-          Staffing Place team will provide you with a bunch of information about
-          the company that is willing to hire you through the marketplace so you
-          have more info to make the best decision.
+          Before embarking on your next remote sales adventure, it&apos;s
+          crucial to assess your readiness and align your career goals. By
+          asking yourself the 3 key questions outlined in this article, you can
+          make informed decisions and increase your chances of success. Remember
+          that the A Staffing Place team will provide you with a bunch of
+          information about the company that is willing to hire you through the
+          marketplace so you have more info to make the best decision.
         </h5>
       </div>
     </div>

@@ -5,7 +5,7 @@ export default function TalentMarketplaceShortcut() {
   return (
     <>
       <div className="flex items-center justify-center h-3/5 flex-col mb-26">
-        <h1 className="text-6xl text-center font-bold pt-48">
+        <h1 className="text-5xl text-center font-bold pt-48">
           WHERE TALENT AND <br />
           OPPORTUNITY COME TOGETHER
         </h1>
@@ -14,13 +14,13 @@ export default function TalentMarketplaceShortcut() {
         </h3>
       </div>
       <div className="flex items-center justify-center mt-10">
-        <div className="flex bg-gray-300 h-40 w-4/5 items-center justify-center bordered">
-          <MagnifyingGlassIcon className="relative left-32 h-12 w-12 blue-text rotate-90" />
+        <div className="flex bg-gray-300 h-28 items-center bordered w-full px-8">
+          <MagnifyingGlassIcon className="relative left-14 h-8 w-8 blue-text rotate-90" />
           <input
-            className="w-3/5 h-24 rounded-full pl-40 text-2xl text-gray-800 mr-32"
+            className="h-16 rounded-full pl-16 text-xl text-gray-800 mr-16 w-3/5"
             placeholder="skills, experience, software expertise and more"
           />
-          <button className="background-blue w-1/5 h-24 rounded-full text-2xl">
+          <button className="background-blue h-16 rounded-full text-xl px-6">
             Discover your next hire
           </button>
         </div>

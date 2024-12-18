@@ -4,13 +4,13 @@ import React from "react";
 
 export default function Header() {
   return (
-    <header className="flex justify-between px-10 h-32">
+    <header className="flex justify-between px-10 h-28">
       <div className="items-center flex px-20">
         <a href="/">
-          <Image width={400} height={200} alt="Logo" src="/white-logo.png" />
+          <Image width={300} height={200} alt="Logo" src="/white-logo.png" />
         </a>
       </div>
-      <nav className="flex space-x-24 items-center mt-3 mr-10 ml-10 text-xl font-medium">
+      <nav className="flex space-x-12 items-center mt-3 mr-10 ml-10 text-xl font-medium pr-5 text-gray-700">
         <a href="/talent-marketplace" className="hover:text-pink-600">
           Talent Marketplace
         </a>

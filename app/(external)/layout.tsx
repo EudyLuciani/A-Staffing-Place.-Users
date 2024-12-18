@@ -9,11 +9,11 @@ export default function ExternalLayout({
 }) {
   return (
     <>
-      <div className="h-42 justify-between px-5 shadow shadow-gray-700">
+      <div className="h-28 justify-between px-5">
         <Header />
       </div>
       {children}
-      <div className="h-80 justify-between px-5 footer">
+      <div className="h-80 justify-between px-5">
         <Footer />
       </div>
     </>

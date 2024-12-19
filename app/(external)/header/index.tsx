@@ -4,10 +4,10 @@ import React from "react";
 
 export default function Header() {
   return (
-    <header className="flex justify-between px-10 h-28">
+    <header className="flex justify-between px-2 h-28">
       <div className="items-center flex px-20">
         <a href="/">
-          <Image width={300} height={200} alt="Logo" src="/white-logo.png" />
+          <Image width={320} height={200} alt="Logo" src="/white-logo.png" />
         </a>
       </div>
       <nav className="flex space-x-12 items-center mt-3 mr-10 ml-10 text-xl font-medium pr-5 text-gray-700">

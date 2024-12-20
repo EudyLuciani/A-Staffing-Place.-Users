@@ -8,16 +8,16 @@ export default function HowTo() {
   return (
     <>
       <div className="flex items-center justify-center h-1/5 flex-col mb-10">
-        <h1 className="text-2xl blue-text text-center font-extrabold tracking-tight">
+        <h1 className="text-3xl blue-text text-center font-extrabold tracking-tight">
           HOW TO USE A STAFFING PLACE TO HIRE YOUR NEXT SALES TOP PERFORMER?
         </h1>
       </div>
-      <div className="flex items-center justify-center h-3/5 text-xl">
+      <div className="flex items-center justify-center h-3/5 text-2xl">
         <div className="flex flex-col items-center justify-center mb-40 pt-10 pr-5 pl-12">
           <div className="green-text mb-8 mr-10 pl-56">
             <GlobeAmericasIcon className="w-24" />
           </div>
-          <div className="pl-24 pr-4 font-medium">
+          <div className="pl-24 pr-4">
             <h1>
               Go to Talent Marketplace and start filtering based on your
               requirements, watch candidates videos, ask them questions or set
@@ -32,7 +32,7 @@ export default function HowTo() {
           <div className="green-text mb-8 mr-8">
             <ComputerDesktopIcon className="w-24" />
           </div>
-          <div className="pl-8 pr-4 font-medium">
+          <div className="pl-8 pr-4">
             <h1>
               Enter your availability for an interview and read the email you
               are going to receive with further instructions
@@ -46,7 +46,7 @@ export default function HowTo() {
           <div className="green-text mb-8 pl-16 mr-28">
             <CreditCardIcon className="w-24" />
           </div>
-          <div className="pr-24 pl-4 font-medium w-full">
+          <div className="pr-24 pl-4 w-full">
             <h1>
               Hire and pay them through A Staffing Place marketplace! With no
               fees, no markups nor hidden costs
@@ -55,7 +55,7 @@ export default function HowTo() {
         </div>
       </div>
       <div className="flex items-center justify-center">
-        <button className="background-blue w-4/12 h-20 rounded-full text-xl text-gray-100">
+        <button className="background-blue w-4/12 h-20 rounded-full text-2xl text-gray-100">
           Schedule a consultation
         </button>
       </div>

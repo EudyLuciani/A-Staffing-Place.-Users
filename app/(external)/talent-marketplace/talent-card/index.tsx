@@ -4,10 +4,10 @@ function TalentCard({ talent }: { talent: string }) {
   //const { picture, name, country, experience } = salesman;
 
   return (
-    <div className="flex flex-row">
-      <div className="w-full mr-10 rounded overflow-hidden shadow-lg shadow-gray-700 flex flex-col pt-10 border-t-gray-300 border mb-12">
-        <div className="flex">
-          <div className="w-2/5 ml-20 text-left text-lg">
+    <div className="flex flex-row pl-0">
+      <div className="w-full rounded overflow-hidden shadow-lg shadow-gray-700 flex flex-col pt-10 border-t-gray-300 border mb-12 px-0 w-[1150px] mr-5">
+        <div className="flex pl-10 mb-12 pr-0">
+          <div className="text-left text-lg px-0 w-[400px]">
             <div className="mb-1 font-medium text-xl text-center">Pedro</div>
             <div className="font-bold text-xl text-center mb-5">
               Account Executive
@@ -31,8 +31,8 @@ function TalentCard({ talent }: { talent: string }) {
             <p className="inline ml-2">Immediately</p>
             <br />
           </div>
-          <div className="w-4/5 ml-20">
-            <div className="flex justify-between mx-20">
+          <div className="pl-10 pr-0">
+            <div className="flex justify-between px-0 mx-0 w-[700px]">
               <div className="">
                 <img
                   className="w-[250px] h-[250px] bordered-25"
@@ -46,8 +46,8 @@ function TalentCard({ talent }: { talent: string }) {
                 ></iframe>
               </div>
             </div>
-            <div className="flex flex-col justify-center text-center text-xl">
-              <div className="justify-center items-center text-center text-lg font-medium text-white space-x-2 mb-5">
+            <div className="flex flex-col justify-center text-center text-xl px-0">
+              <div className="justify-center items-center text-center text-lg font-medium text-white space-x-8 mb-5">
                 <button className="background-blue py-2 px-5 bordered mb-3 mt-10">
                   Ask a question
                 </button>

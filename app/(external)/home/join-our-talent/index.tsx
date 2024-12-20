@@ -4,7 +4,7 @@ import Image from "next/image";
 export default function JoinOurTalent() {
   return (
     <>
-      <div className="flex w-full pt-28 pl-0 pr-5">
+      <div className="flex w-full pt-32 pl-0 pr-5">
         <div className="relative top-16 pl-10 pr-36">
           <Image
             width={500}
@@ -15,10 +15,10 @@ export default function JoinOurTalent() {
           />
         </div>
         <div className="flex items-center flex-col px-0">
-          <h1 className="text-2xl blue-text text-center font-extrabold tracking-tight mb-12">
+          <h1 className="text-3xl blue-text text-center font-extrabold tracking-tight mb-24">
             BE PART OF SOMETHING GREAT!
           </h1>
-          <h4 className="text-xl font-medium mb-20 text-justify">
+          <h4 className="text-2xl mb-24 text-justify">
             A Staffing Place was created with the mission of connecting
             world-class talent with opportunities in the U.S. job market by
             offering dual support: helping business owners fill their revenue

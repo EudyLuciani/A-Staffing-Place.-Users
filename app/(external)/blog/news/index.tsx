@@ -10,7 +10,7 @@ export default function News() {
         </h1>
       </div>
       <div className="grid grid-cols-11">
-        <div className="col-start-2 col-span-5">
+        <div className="col-start-1 col-span-7 pl-20">
           <p className="font-medium text-lg text-gray-500">
             by Eudy Luciani | October 16, 2024
           </p>

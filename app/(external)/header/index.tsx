@@ -20,7 +20,7 @@ export default function Header() {
       <nav className="flex space-x-12 items-center mt-3 mr-10 ml-10 text-2xl font-medium pr-5 text-gray-700">
         {menu_items.map((item) => {
           return (
-            <a href={item.url} className="menu-item">
+            <a href={item.url} className="menu-item" key={item.name}>
               {item.name}
             </a>
           );

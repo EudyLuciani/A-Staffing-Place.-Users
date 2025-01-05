@@ -106,7 +106,7 @@ export default function JobSeekers() {
             </p>
             <p className="text-xl px-14 pb-8">
               This process usually takes a few days. If any issues are found
-              with your profile or video, you'll be contacted to make the
+              with your profile or video, you&apos;ll be contacted to make the
               necessary changes.
             </p>
             <p className="font-extrabold text-gray-400 text-2xl number-id">2</p>

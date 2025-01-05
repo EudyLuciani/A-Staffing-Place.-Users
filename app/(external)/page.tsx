@@ -14,13 +14,13 @@ function Home() {
       <div className="h-screen background-gray">
         <HowTo />
       </div>
-      <div className="h-screen bg-pink-200">
+      <div className="h-screen join-our-talent">
         <JoinOurTalent />
       </div>
-      <div className="h-screen shadow shadow-pink-700">
+      <div className="h-screen shadow">
         <OurWhy />
       </div>
-      <div className="h-screen bg-pink-200">
+      <div className="h-screen blog-news">
         <BlogsNews />
       </div>
     </div>

@@ -11,11 +11,62 @@
 }
 
 .home-talent-search {
-  background-size: fill;
+  background-size: cover;
+  background-color: black;
   background-repeat: no-repeat;
   background-position: center;
-  background-color: black;
+  background-image: url("../public/homeTalentSearch.jpg");
   color: white;
+}
+
+.join-our-talent {
+  background-image: url("../public/green-waves-bg.jpg");
+  background-repeat: no-repeat;
+  background-position-y: 10vw;
+}
+
+.people {
+  background-image: url("../public/Imagen-principal.png");
+  height: 50vh;
+}
+
+.interlude {
+  background-repeat: no-repeat;
+  padding: 0;
+  background-size: cover;
+}
+
+.first-interlude {
+  background-image: url("../public/Imagen-de-el-primer-cintillo.jpg");
+  width: 104vw;
+  height: 30vh;
+  background-position-y: -410px;
+  position: relative;
+  left: -4vw;
+}
+
+.number-id {
+  position: relative;
+  bottom: 0;
+}
+
+.second-interlude {
+  background-image: url("../public/Imagen-del-segundo-cintillo.avif");
+  width: 104vw;
+  height: 30vh;
+  background-position-y: -530px;
+  position: relative;
+  left: -4vw;
+}
+
+.get-started {
+  position: relative;
+  height: 85vh;
+  top: -80px;
+}
+
+.blog-news {
+  
 }
 
 .background-blue {

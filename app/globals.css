@@ -45,11 +45,6 @@
   left: -4vw;
 }
 
-.number-id {
-  position: relative;
-  bottom: 0;
-}
-
 .second-interlude {
   background-image: url("../public/Imagen-del-segundo-cintillo.avif");
   width: 104vw;
@@ -62,11 +57,7 @@
 .get-started {
   position: relative;
   height: 85vh;
-  top: -80px;
-}
-
-.blog-news {
-  
+  top: -40px;
 }
 
 .background-blue {

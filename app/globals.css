@@ -140,10 +140,57 @@ body div {
   }
 }
 
-.remote-working-benefist {
+body {
   background-color: #f1f0ee;
 }
 
 .recruiting-step {
+  height: 358px;
+}
+
+.remote-working-benefits {
+ position: relative;
+ width: 104vw;
+ left: -4vw;
+ padding-left: 0;
+ padding-right: 4vw;
+}
+
+.step-card {
+  background-color: #d1d5db;
   height: 350px;
+  width: 350px;
+  z-index: -1;
+  position: relative;
+  top: 45px;
+  left: 75px;
+  border-radius: 30px;
+}
+
+.second {
+  left: 225px;
+}
+
+.third {
+  left: 375px;
+}
+
+
+.steps-row {
+  position: relative;
+  top: -350px;
+}
+
+.second-row {
+  top: -630px;
+}
+
+.bg-second-row {
+  position: relative;
+  top: -285px
+}
+
+.us-companies-pitch {
+  height: 108hv;
+  max-height: 108vh;
 }

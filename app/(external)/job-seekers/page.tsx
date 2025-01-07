@@ -27,7 +27,7 @@ export default function JobSeekers() {
           </div>
         </div>
       </div>
-      <div className="remote-working-benefits text-center px-40 mb-14">
+      <div className="remote-working-benefits text-center pb-14 bg-gray-300">
         <p className="font-bold pt-7 uppercase blue-text text-2xl mb-16">
           Benefits of working remotely
         </p>
@@ -66,7 +66,7 @@ export default function JobSeekers() {
       </div>
       <div className="interlude first-interlude mb-5"></div>
       <div className="us-companies-pitch">
-        <div className="text-center pt-10 pb-8">
+        <div className="text-center pt-3 pb-5">
           <p className="text-2xl tracking-tight pb-3">
             US Companies use ASP Marketplace to review, interview and hire top
             of the line candidates from everywhere.
@@ -75,15 +75,20 @@ export default function JobSeekers() {
             Land your dream sales job with us! Here&apos;s how it works:
           </p>
         </div>
-        <div className="flex flex-row pb-0">
-          <div className="w-2/5 tracking-tight pb-12">
+        <div className="flex flex-row">
+          <div className="step-card"></div>
+          <div className="step-card second"></div>
+          <div className="step-card third"></div>
+        </div>
+        <div className="flex flex-row steps-row">
+          <div className="w-2/5 tracking-tight">
             <div className="px-0 flex flex-col items-center recruiting-step">
               <Image
                 width={80}
                 height={80}
                 alt="Join our talent"
                 src="/How-it-works-icon-1.png"
-                className="bordered-25 max-w-2xl"
+                className="max-w-2xl pb-2"
               />
               <p className="text-xl blue-text font-bold px-14 py-5">
                 Join our free community for top salespeople.
@@ -95,14 +100,14 @@ export default function JobSeekers() {
             </div>
             <p className="font-bold text-gray-400 text-xl text-center">1</p>
           </div>
-          <div className="w-2/5 tracking-tight">
+          <div className="w-2/5 tracking-tight pb-0 mb-0">
             <div className="px-0 flex flex-col items-center recruiting-step">
               <Image
                 width={80}
                 height={80}
                 alt="Join our talent"
                 src="/How-it-works-icon-1.png"
-                className="bordered-25 max-w-2xl"
+                className="max-w-2xl pb-2"
               />
               <p className="text-xl blue-text font-bold px-14 py-5">
                 Your profile is currently pending marketplace approval.
@@ -115,14 +120,14 @@ export default function JobSeekers() {
             </div>
             <p className="font-bold text-gray-400 text-xl text-center">2</p>
           </div>
-          <div className="w-2/5 tracking-tight">
+          <div className="w-2/5 tracking-tight pb-0 mb-0">
             <div className="px-0 flex flex-col items-center recruiting-step">
               <Image
                 width={80}
                 height={80}
                 alt="Join our talent"
                 src="/How-it-works-icon-3.png"
-                className="bordered-25 max-w-2xl"
+                className="max-w-2xl pb-2"
               />
               <p className="text-xl blue-text font-bold px-14 py-5">
                 Your profile will be visible to hiring managers soon.
@@ -135,7 +140,12 @@ export default function JobSeekers() {
             <p className="font-bold text-gray-400 text-xl text-center">3</p>
           </div>
         </div>
-        <div className="flex flex-row">
+        <div className="flex flex-row bg-second-row">
+          <div className="step-card"></div>
+          <div className="step-card second"></div>
+          <div className="step-card third"></div>
+        </div>
+        <div className="flex flex-row steps-row second-row">
           <div className="w-2/5 tracking-tight">
             <div className="px-0 flex flex-col items-center recruiting-step">
               <Image

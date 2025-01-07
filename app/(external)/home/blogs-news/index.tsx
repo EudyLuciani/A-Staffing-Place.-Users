@@ -12,7 +12,7 @@ export default function BlogsNews() {
   return (
     <div>
       <div className="flex items-center justify-center flex-col mb-24">
-        <h1 className="text-3xl blue-text text-center font-extrabold tracking-tight pt-24">
+        <h1 className="text-3xl blue-text text-center font-bold tracking-tight pt-24">
           TAKE A LOOK AT OUR LATEST NEWS
         </h1>
       </div>

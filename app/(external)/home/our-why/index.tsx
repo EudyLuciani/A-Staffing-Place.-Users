@@ -3,7 +3,7 @@ import React from "react";
 export default function OurWhy() {
   return (
     <div className="flex items-center flex-col pt-48">
-      <h1 className="text-3xl blue-text text-center font-extrabold tracking-tight mb-32">
+      <h1 className="text-3xl blue-text text-center font-bold tracking-tight mb-32">
         OUR WHY
       </h1>
       <h4 className="text-2xl w-3/5 mb-36 text-justify">

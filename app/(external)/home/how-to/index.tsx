@@ -12,8 +12,8 @@ export default function HowTo() {
           HOW TO USE A STAFFING PLACE TO HIRE YOUR NEXT SALES TOP PERFORMER?
         </h1>
       </div>
-      <div className="flex items-center h-3/5 text-2xl">
-        <div className="flex flex-col items-center justify-center mb-40 pt-2 pr-5 pl-0">
+      <div className="flex items-center h-2/5 text-2xl bg-gray-300 bordered mb-40">
+        <div className="flex flex-col items-center justify-center mb-5 pt-2 pr-5 pl-0">
           <div className="green-text mb-8 mr-10 globe-icon">
             <GlobeAmericasIcon className="w-24" />
           </div>
@@ -31,7 +31,7 @@ export default function HowTo() {
         <div className="flex items-center h-3/5 px-2">
           <ChevronRightIcon className="blue-text h-20" />
         </div>
-        <div className="flex flex-col items-center justify-center mb-40 pt-2 px-5">
+        <div className="flex flex-col items-center justify-center mb-5 pt-2 px-5">
           <div className="green-text mb-8 mr-8">
             <ComputerDesktopIcon className="w-24" />
           </div>
@@ -45,7 +45,7 @@ export default function HowTo() {
         <div className="flex items-center h-3/5 px-5">
           <ChevronRightIcon className="blue-text h-20" />
         </div>
-        <div className="flex flex-col items-center justify-center mb-40 pt-0 pl-5 pr-8">
+        <div className="flex flex-col items-center justify-center mb-5 pt-0 pl-5 pr-8">
           <div className="green-text mb-9 pl-16 mr-28">
             <CreditCardIcon className="w-24" />
           </div>

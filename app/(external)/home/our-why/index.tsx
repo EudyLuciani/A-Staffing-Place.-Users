@@ -20,8 +20,8 @@ export default function OurWhy() {
             seekers to build successful remote sales careers. <br />
             <br />
             We streamline the recruitment process by creating a marketplace that
-            allows employers to see candidates' experiences quickly, ask them
-            questions, and set up interviews right away.
+            allows employers to see candidates&apos; experiences quickly, ask
+            them questions, and set up interviews right away.
           </h4>
           <button className="background-blue h-16 rounded-full text-2xl text-gray-100 pb-2 px-16">
             More about ASP

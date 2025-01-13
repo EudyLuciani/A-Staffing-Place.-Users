@@ -5,7 +5,7 @@ export default function TalentMarketplaceShortcut() {
   return (
     <>
       <div className="flex h-3/5 flex-col mb-26 pl-0">
-        <h1 className="text-7xl font-bold pt-48">
+        <h1 className="text-7xl font-bold pt-52">
           Start Building Your <br /> Dream Team Today!
         </h1>
         <h3 className="text-5xl mt-4 green-text">

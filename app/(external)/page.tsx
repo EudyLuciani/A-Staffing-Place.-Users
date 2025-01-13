@@ -14,7 +14,7 @@ function Home() {
       <div className="h-screen">
         <OurWhy />
       </div>
-      <div className="h-screen bg-gray-200">
+      <div className="h-screen">
         <HowTo />
       </div>
       <div className="h-screen blog-news">

@@ -4,12 +4,12 @@ import React from "react";
 export default function TalentMarketplaceShortcut() {
   return (
     <>
-      <div className="flex items-center justify-center h-3/5 flex-col mb-26">
-        <h1 className="text-6xl text-center font-bold pt-48">
-          Start Building Your Dream Team Today!
+      <div className="flex h-3/5 flex-col mb-26 pl-0">
+        <h1 className="text-7xl font-bold pt-48">
+          Start Building Your <br /> Dream Team Today!
         </h1>
-        <h3 className="text-5xl text-center mt-4">
-          Top International talent for US businesses
+        <h3 className="text-5xl mt-4 green-text">
+          Top International Talent <br /> for US Businesses
         </h3>
       </div>
       <div className="flex items-center justify-center mt-10">

@@ -11,11 +11,11 @@ function Home() {
       <div className="h-screen text-gray-100">
         <TalentMarketplaceShortcut />
       </div>
-      <div className="h-screen bg-gray-200">
-        <HowTo />
+      <div className="h-screen">
+        <OurWhy />
       </div>
       <div className="h-screen bg-gray-200">
-        <OurWhy />
+        <HowTo />
       </div>
       <div className="h-screen blog-news">
         <BlogsNews />

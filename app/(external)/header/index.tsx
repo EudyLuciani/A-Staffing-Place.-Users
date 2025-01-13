@@ -14,7 +14,12 @@ export default function Header() {
     <header className="flex justify-between px-2 h-28">
       <div className="items-center flex px-20">
         <a href="/">
-          <Image width={320} height={200} alt="Logo" src="/white-logo.png" />
+          <Image
+            width={320}
+            height={200}
+            alt="Logo"
+            src="/Logotipo_Principal.png"
+          />
         </a>
       </div>
       <nav className="flex space-x-12 items-center mt-3 mr-10 ml-10 text-2xl font-medium pr-5 text-gray-700">

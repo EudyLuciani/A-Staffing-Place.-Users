@@ -20,8 +20,7 @@
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
-  background-image: url("../public/homeTalentSearch.jpg");
-  filter: brightness(0.4) contrast(1.2);
+  background-image: url("../public/expanded_image.jpg");
   color: white;
 }
 
@@ -140,10 +139,6 @@ body div {
   }
 }
 
-body {
-  background-color: #f1f0ee;
-}
-
 .recruiting-step {
   height: 358px;
 }
@@ -193,4 +188,9 @@ body {
 .us-companies-pitch {
   height: 108hv;
   max-height: 108vh;
+}
+
+.our-why {
+  position: absolute;
+  right: 50px;
 }

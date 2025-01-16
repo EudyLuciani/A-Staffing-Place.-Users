@@ -22,6 +22,10 @@
   background-position: center;
   background-image: url("../public/expanded_image.jpg");
   color: white;
+  &:hover {
+    -webkit-filter: grayscale(100%);
+    filter: grayscale(100%);
+  }
 }
 
 .globe-icon {
@@ -117,11 +121,11 @@
 
 }
 
-footer {
-  background-color: #08035f;
+.footer {
   width: 104vw;
   position: relative;
-  left: -4vw;
+  left: -7vw;
+  background-color: #060260;
 }
 
 body {
@@ -190,6 +194,13 @@ body div {
   max-height: 108vh;
 }
 
-.our-why {
-  
+.media-sites {
+  background-color: white;
+  border-radius: 40px;
+  width: 55px;
+  max-width: 55px;
+  height: 220px;
+  position: absolute;
+  right: 150px;
+  top: 70px;
 }

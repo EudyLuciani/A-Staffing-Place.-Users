@@ -27,9 +27,9 @@ export default function News() {
             So, are you considering making a move in your sales career?
           </h4>
           <h5 className="">
-            When youare thinking about your next remote sales challenge you have
-            to set yourself up for success before even starting visiting any job
-            board. Take some minutes to ask yourself these 3 important
+            When you are thinking about your next remote sales challenge you
+            have to set yourself up for success before even starting visiting
+            any job board. Take some minutes to ask yourself these 3 important
             questions:
           </h5>
         </div>

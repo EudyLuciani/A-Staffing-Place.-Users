@@ -17,7 +17,7 @@ function Home() {
       <div className="h-screen">
         <HowTo />
       </div>
-      <div className="h-screen blog-news">
+      <div className="h-screen">
         <BlogsNews />
       </div>
     </div>

@@ -16,10 +16,10 @@ export default function TalentMarketplaceShortcut() {
         <div className="flex bg-gray-300 h-36 items-center bordered w-full pl-8 pr-8">
           <MagnifyingGlassIcon className="relative left-14 h-8 w-8 blue-text rotate-90" />
           <input
-            className="h-16 rounded-full pl-16 text-2xl text-gray-800 mr-32 w-3/5"
+            className="h-20 rounded-full pl-16 text-2xl text-gray-800 mr-24 w-3/5"
             placeholder="Search our talent pool by skills, industry experience, software expertise and more."
           />
-          <button className="background-blue h-16 rounded-full text-2xl px-6">
+          <button className="background-blue h-20 rounded-full text-2xl px-8 py-2 font-bold">
             Browse Available Talent Now!
           </button>
         </div>

@@ -15,8 +15,8 @@ export default function Header() {
       <div className="items-center flex px-20">
         <a href="/">
           <Image
-            width={320}
-            height={200}
+            width={350}
+            height={180}
             alt="Logo"
             src="/Logotipo_Principal.png"
           />

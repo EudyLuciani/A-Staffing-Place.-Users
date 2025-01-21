@@ -14,58 +14,66 @@ export default function HowTo() {
           How to use A Staffing Place for hiring?
         </h1>
       </div>
-      <div className="flex items-center h-2/5 text-2xl bg-gray-300 bordered mb-16 text-center shadow shadow-gray-500">
-        <div className="flex flex-col items-center justify-center mb-5 pt-2 pl-0">
-          <div className="green-text mb-8 mr-16 globe-icon">
+      <div className="flex items-center text-2xl bg-gray-300 bordered mb-16 text-center shadow shadow-gray-500">
+        <div className="flex flex-col justify-center items-center mb-8 pt-3 px-0 auto-cols-auto">
+          <div className="green-text mb-2">
             <MagnifyingGlassCircleIcon className="w-24" />
           </div>
-          <div className="pl-10 pr-4">
-            <h1>
-              Go to{" "}
+          <div className="px-0">
+            <h1 className="blue-text pb-2 text-3xl font-bold">Step #1</h1>
+            <h1 className="blue-text pb-4 font-bold">
               <a href="/talent-marketplace" className="blue-text">
-                Talent Marketplace
-              </a>{" "}
-              and start filtering based on your requirements, watch candidates
-              videos, ask them questions or set up an interview directly.
+                Explore the Talent Marketplace
+              </a>
             </h1>
+            <p className="text-justify">
+              Search and filter candidates based on your specific criteria.
+              Review their profiles, watch video introductions, and ask
+              questions if you want to know something specific about their
+              background.
+            </p>
           </div>
         </div>
         <div className="flex items-center h-3/5 px-2">
           <ChevronRightIcon className="blue-text h-20" />
         </div>
-        <div className="flex flex-col items-center justify-center mb-5 pt-2 px-5">
-          <div className="green-text mb-8 ml-3">
-            <ComputerDesktopIcon className="w-24" />
+        <div className="flex flex-col justify-center items-center mb-8 pt-3 px-0 auto-cols-auto">
+          <div className="green-text mb-2">
+            <ComputerDesktopIcon className="w-24 h-24" />
           </div>
-          <div className="pl-8 pr-4">
-            <h1>
-              Enter your availability for an interview and read the email you
-              are going to receive with further instructions.
+          <div className="px-0">
+            <h1 className="blue-text pb-2 text-3xl font-bold">Step #2</h1>
+            <h1 className="blue-text pb-4 font-bold">
+              Choose and Schedule Interviews
             </h1>
+            <p className="text-justify">
+              Select the candidate(s) you&apos;d like to interview. Set your
+              availability, and our team will guide you through the process to
+              ensure a smooth and seamless interview experience.
+            </p>
           </div>
         </div>
-        <div className="flex items-center h-3/5 px-5">
+        <div className="flex items-center h-3/5 px-2">
           <ChevronRightIcon className="blue-text h-20" />
         </div>
-        <div className="flex flex-col items-center justify-center mb-5 pt-2 px-5">
-          <div className="green-text mb-9 pl-20 mr-8">
-            <CreditCardIcon className="w-24" />
+        <div className="flex flex-col justify-center items-center mb-8 pt-3 px-0 auto-cols-auto">
+          <div className="green-text mb-0">
+            <CreditCardIcon className="w-28" />
           </div>
-          <div className="pr-10 pl-4 w-full">
-            <h1>
-              Hire and pay them through A Staffing Place marketplace! With no
-              fees, no markups nor hidden costs.
+          <div className="px-0">
+            <h1 className="blue-text pb-2 text-3xl font-bold">Step #3</h1>
+            <h1 className="blue-text pb-4 font-bold">
+              Hire and Pay Through Us
             </h1>
+            <p className="text-justify">
+              Extend an offer to your chosen candidate, and securely process
+              payment through A Staffing Place. You&apos;ll have support
+              throughout the entire process to ensure everything goes smoothly.
+            </p>
           </div>
         </div>
       </div>
       <div className="flex flex-row space-x-32 mb-16 text-xl font-bold text-gray-700 capitalize">
-        <div className="flex flex-row space-x-0 px-0 mx-0">
-          <div className="px-0 pr-4">
-            <CheckCircleIcon className="w-14 green-text mx-0 px-0" />
-          </div>
-          <h1>We work in your same time zone</h1>
-        </div>
         <div className="flex flex-row space-x-0 px-0 mx-0">
           <div className="px-0 pr-4">
             <CheckCircleIcon className="w-14 green-text mx-0 px-0" />
@@ -82,11 +90,17 @@ export default function HowTo() {
           <div className="px-0 pr-4">
             <CheckCircleIcon className="w-14 green-text mx-0 px-0" />
           </div>
-          <h1>Comprehensive Support</h1>
+          <h1>We work in your same time zone</h1>
+        </div>
+        <div className="flex flex-row space-x-0 px-0 mx-0">
+          <div className="px-0 pr-4">
+            <CheckCircleIcon className="w-14 green-text mx-0 px-0" />
+          </div>
+          <h1>Pre-vetted Sales Candidates</h1>
         </div>
       </div>
       <div className="flex items-center justify-center">
-        <button className="background-blue w-3/12 h-20 rounded-full text-2xl text-gray-100 capitalize">
+        <button className="background-blue px-8 h-20 rounded-full text-2xl text-gray-100 capitalize font-bold">
           let&apos;s book a call!
         </button>
       </div>

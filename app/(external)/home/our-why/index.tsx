@@ -13,20 +13,21 @@ export default function OurWhy() {
             <Image width={800} height={800} alt="Logo" src="/iso+flag.png" />
           </div>
           <div className="flex items-center flex-col pt-20 w-3/5 our-why">
-            <h4 className="text-2xl mb-20 text-justify">
-              A Staffing Place was created to connect world-class talent with
-              opportunities in the U.S. market by offering dual support: helping
-              business owners fill their revenue operations roles with top-notch
-              professionals while empowering those job seekers to build
-              successful remote sales careers. <br />
+            <h4 className="text-2xl mb-32 text-justify">
+              A Staffing Place was founded with the mission to connect
+              world-class talent with opportunities in the U.S. job market. We
+              offer dual support: helping companies fill their sales roles with
+              top-tier professionals while empowering our sales community to
+              build successful remote careers.
               <br />
-              We streamline the recruitment process by creating a marketplace
-              that allows employers to see candidates&apos; experiences quickly,
-              ask them questions, and set up interviews immediately.
+              <br />
+              Our platform streamlines the recruitment process by creating a
+              marketplace where employers can quickly view candidates&apos;
+              experience, ask questions, and schedule interviews seamlessly.
             </h4>
           </div>
         </div>
-        <button className="background-blue h-16 rounded-full text-2xl text-gray-100 pt-2 pb-2 px-16 w-2/5">
+        <button className="background-blue h-20 rounded-full text-2xl text-gray-100 pt-2 pb-2 px-8 font-bold">
           Learn More About Us!
         </button>
       </div>

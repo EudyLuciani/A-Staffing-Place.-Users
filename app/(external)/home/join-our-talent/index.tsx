@@ -33,7 +33,7 @@ export default function JoinOurTalent() {
             aspernatur aut odit aut fugit, sed quia consequuntur magni dolores
             eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam.
           </h4>
-          <button className="background-blue h-16 rounded-full text-2xl text-gray-100 px-6 pb-2">
+          <button className="background-blue h-16 rounded-full text-2xl text-gray-100 px-6 pb-2 capitalize">
             Join our talent pool
           </button>
         </div>

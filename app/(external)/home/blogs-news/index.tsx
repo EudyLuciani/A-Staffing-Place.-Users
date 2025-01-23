@@ -22,7 +22,7 @@ export default function BlogsNews() {
         })}
       </div>
       <div className="flex flex-col items-center">
-        <button className="background-blue h-20 rounded-full text-2xl text-gray-100 pt-2 pb-2 px-8 font-bold">
+        <button className="background-blue h-20 rounded-full text-2xl text-gray-100 pt-2 pb-2 px-8 font-bold capitalize">
           <a href="/blog">
             Dive into More Articles <span className="green-text">HERE!</span>
           </a>

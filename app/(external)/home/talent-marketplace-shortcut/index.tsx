@@ -19,7 +19,7 @@ export default function TalentMarketplaceShortcut() {
             className="h-20 rounded-full pl-16 text-2xl text-gray-800 mr-24 w-3/5"
             placeholder="Search our talent pool by skills, industry experience, software expertise and more."
           />
-          <button className="background-blue h-20 rounded-full text-2xl px-8 py-2 font-bold">
+          <button className="background-blue h-20 rounded-full text-2xl px-8 py-2 font-bold capitalize">
             Browse Available Talent Now!
           </button>
         </div>

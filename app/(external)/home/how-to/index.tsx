@@ -20,7 +20,7 @@ export default function HowTo() {
             <MagnifyingGlassCircleIcon className="w-24" />
           </div>
           <div className="px-0">
-            <h1 className="blue-text pb-2 text-3xl font-bold">Step #1</h1>
+            <h1 className="blue-text pb-2 text-3xl">Step #1</h1>
             <h1 className="blue-text pb-4 font-bold">
               <a href="/talent-marketplace" className="blue-text">
                 Explore the Talent Marketplace
@@ -42,7 +42,7 @@ export default function HowTo() {
             <ComputerDesktopIcon className="w-24 h-24" />
           </div>
           <div className="px-0">
-            <h1 className="blue-text pb-2 text-3xl font-bold">Step #2</h1>
+            <h1 className="blue-text pb-2 text-3xl">Step #2</h1>
             <h1 className="blue-text pb-4 font-bold">
               Choose and Schedule Interviews
             </h1>
@@ -61,7 +61,7 @@ export default function HowTo() {
             <CreditCardIcon className="w-28" />
           </div>
           <div className="px-0">
-            <h1 className="blue-text pb-2 text-3xl font-bold">Step #3</h1>
+            <h1 className="blue-text pb-2 text-3xl">Step #3</h1>
             <h1 className="blue-text pb-4 font-bold">
               Hire and Pay Through Us
             </h1>

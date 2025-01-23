@@ -1,7 +1,6 @@
 import React from "react";
 import TalentMarketplaceShortcut from "./home/talent-marketplace-shortcut";
 import HowTo from "./home/how-to";
-import JoinOurTalent from "./home/join-our-talent";
 import OurWhy from "./home/our-why";
 import BlogsNews from "./home/blogs-news";
 

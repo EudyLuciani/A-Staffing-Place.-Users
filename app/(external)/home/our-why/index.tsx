@@ -27,7 +27,7 @@ export default function OurWhy() {
             </h4>
           </div>
         </div>
-        <button className="background-blue h-20 rounded-full text-2xl text-gray-100 pt-2 pb-2 px-8 font-bold">
+        <button className="background-blue h-20 rounded-full text-2xl text-gray-100 pt-2 pb-2 px-8 font-bold capitalize">
           Learn More About Us!
         </button>
       </div>

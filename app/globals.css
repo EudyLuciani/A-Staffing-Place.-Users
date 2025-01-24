@@ -67,12 +67,13 @@
   height: 40vh;
   position: relative;
   left: -4vw;
-  top: -35vh;
+  top: 5vh;
 }
 
 .second-interlude-img {
   position: relative;
-  top: 0;
+  top: -40vh;
+  height: 40vh;
   background-image: url("../public/Imagen-del-segundo-cintillo.avif");
   filter: brightness(0.3) contrast(1.2);
   background-position-y: -530px;
@@ -221,4 +222,16 @@ body div {
 .top-questions {
   position: relative;
   top: -40vh;
+  min-height: 50vh;
+  height: 70vh;
+  max-height: 85vh;
+}
+
+.faq {
+  max-height: 130vh;
+  position: relative;
+  overflow-y: scroll;
+  width: 100vw;
+  left: -4vw;
+  overflow-x: hidden;
 }

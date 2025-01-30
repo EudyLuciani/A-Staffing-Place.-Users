@@ -8,12 +8,12 @@ const FAQData = [
   {
     title: "Will I be working directly for A Staffing Place?",
     answer:
-      "The number of hours you'll work each week depends on the specific role and company. Most positions are full-time, but details will be provided during the hiring process.",
+    "No, A Staffing Place is a platform that connects job seekers with hiring managers and companies. Once hired, you'll work directly for the company that offers you the job as a contractor.",
   },
   {
     title: "How many hours will I be required to work a week?",
     answer:
-      "No, A Staffing Place is a platform that connects job seekers with hiring managers and companies. Once hired, you'll work directly for the company that offers you the job as a contractor.",
+      "The number of hours you'll work each week depends on the specific role and company. Most positions are full-time, but details will be provided during the hiring process.",
   },
   {
     title: "Which Time Zone will the job be in?",

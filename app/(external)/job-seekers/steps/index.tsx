@@ -6,7 +6,7 @@ export default function Steps() {
   return (
     <div className="us-companies-pitch h-screen">
       <div className="text-center pt-3 pb-5">
-        <p className="blue-text text-4xl capitalize font-bold">
+        <p className="blue-text text-4xl capitalize font-bold pt-2">
           Secure your dream sales job! Here&apos;s how the process works:
         </p>
       </div>

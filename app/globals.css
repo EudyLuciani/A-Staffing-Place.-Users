@@ -22,10 +22,6 @@
   background-position: center;
   background-image: url("../public/expanded_image.jpg");
   color: white;
-  &:hover {
-    -webkit-filter: grayscale(100%);
-    filter: grayscale(100%);
-  }
 }
 
 .join-our-talent {
@@ -236,7 +232,7 @@ body div {
   overflow-x: hidden;
 }
 
-.our-why {
+.about-our-why {
   position: absolute;
   width: 100vw;
   z-index: -1;
@@ -248,8 +244,4 @@ body div {
   background-position: left;
   background-image: url("../public/About_us.jpg");
   color: white;
-  &:hover {
-    -webkit-filter: grayscale(100%);
-    filter: grayscale(100%);
-  }
 }

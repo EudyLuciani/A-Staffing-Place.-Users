@@ -23,7 +23,7 @@ export default function AboutOurWhy() {
           </h4>
         </div>
       </div>
-      <div className="our-why"></div>
+      <div className="about-our-why"></div>
     </>
   );
 }

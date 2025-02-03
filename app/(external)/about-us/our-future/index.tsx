@@ -22,12 +22,11 @@ export default function OurFuture() {
           return (
             <div className="flex flex-row space-x-0 px-0 mx-0">
               <div className="px-0 pr-4">
-                <CheckCircleIcon
-                  key={item.name}
-                  className="w-14 green-text mx-0 px-0"
-                />
+                <CheckCircleIcon className="w-14 green-text mx-0 px-0" />
               </div>
-              <h1 className="pt-3">{item.name}</h1>
+              <h1 className="pt-3" key={item.name}>
+                {item.name}
+              </h1>
             </div>
           );
         })}

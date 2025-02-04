@@ -9,17 +9,16 @@ export default function AboutOurWhy() {
         </h1>
         <div className="pt-20 w-3/5">
           <h4 className="text-2xl mb-32 text-justify">
-            A Staffing Place was created with the mission of connecting
-            world-class talent with opportunities in the U.S. job market.
-            Offering dual support: helping business owners fill their revenue
-            operations roles with top-notch professionals while empowering those
-            professionals to build successful remote sales careers.
+            A Staffing Place was founded with the mission to connect world-class
+            talent with opportunities in the U.S. job market. We offer dual
+            support: helping companies fill their sales roles with top-tier
+            professionals while empowering our sales community to build
+            successful remote careers.
             <br />
             <br />
-            We streamline the recruitment process by creating a marketplace that
-            serves as a shortcut for business owners to see candidates&apos;
-            experience, ask them questions, and set up interviews in the fastest
-            way possible.
+            Our platform streamlines the recruitment process by creating a
+            marketplace where employers can quickly view candidates&apos;
+            experience, ask questions, and schedule interviews seamlessly.
           </h4>
         </div>
       </div>

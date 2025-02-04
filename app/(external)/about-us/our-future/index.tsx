@@ -17,14 +17,14 @@ export default function OurFuture() {
         </h4>
       </div>
       <h1 className="text-7xl font-bold blue-text text-center">Our Values</h1>
-      <div className="flex space-x-32 pl-0 my-28 text-xl font-bold text-gray-700 capitalize">
+      <div className="flex space-x-20 pl-0 my-28 text-3xl font-bold our-values text-gray-700 capitalize">
         {values.map((item) => {
           return (
             <div className="flex flex-row space-x-0 px-0 mx-0" key={item.name}>
               <div className="px-0 pr-4">
-                <CheckCircleIcon className="w-14 green-text mx-0 px-0" />
+                <CheckCircleIcon className="w-20 green-text mx-0 px-0" />
               </div>
-              <h1 className="pt-3">{item.name}</h1>
+              <h1 className="pt-5">{item.name}</h1>
             </div>
           );
         })}

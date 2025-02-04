@@ -242,6 +242,11 @@ body div {
   background-size: contain;
   background-repeat: no-repeat;
   background-position: left;
-  background-image: url("../public/About_us.jpg");
+  background-image: url("../public/About_us_edited.jpg");
   color: white;
+}
+
+.our-values {
+  position: relative;
+  left: -4vw;
 }

@@ -12,7 +12,7 @@ export default function AboutUs() {
       <div className="h-screen">
         <OurFuture />
       </div>
-      <div className="h-screen">
+      <div className="min-h-screen">
         <WhyChooseUs />
       </div>
     </div>
